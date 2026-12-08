@@ -1,37 +1,42 @@
-# Drag & Dung
+# Drag & Dung | Dungeon adventure
 
-A Unity dungeon game project with enemies, combat, collectibles, and portals.
+A top-down dungeon prototype with combat, enemies, collectables and transitions between scenes.
 
-**Engine:** Unity 2022.3.11f1 · **Language:** C#
-
-## Gameplay
+**Unity 2022.3.11f1** · **C#** · **Game development prototype**
 
 ![Gameplay preview](media/gameplay.png)
+
+## Gameplay
 
 - [Watch gameplay recording 1](media/gameplay-1.mp4)
 - [Watch gameplay recording 2](media/gameplay-2.mp4)
 
-## Open the project
+The recordings were captured in the Unity Editor.
 
-1. Install Unity Hub and Unity Editor **2022.3.11f1**.
-2. Clone this repository with Git LFS installed: `git lfs install` followed by `git clone <repository-url>`.
-3. In Unity Hub, choose **Add project from disk** and select the cloned folder.
-4. Open a project scene from the list below and press Play. Unity will import the assets on first launch.
+## Code highlights
 
-## Scenes
+- **[Combat foundation](Assets/Scripts/Fighter.cs)** — Tracks hit points, an immunity interval and knockback direction when damage is received.
+- **[Movement and collision](Assets/Scripts/Mover.cs)** — Chooses an input axis, flips the sprite and uses 2D box casts to check blocking layers.
+- **[Weapons and encounters](Assets/Scripts/Weapon.cs)** — Works alongside enemy, player and damage scripts to support dungeon encounters.
 
-- `Assets/Scenes/Dungens-1.unity`
-- `Assets/Scenes/Level-1.unity`
-- `Assets/Scenes/SampleScene.unity`
-- `Assets/Scenes/Spawning Scene.unity`
+These links point to the actual implementation, making it easy to explore the mechanics in context.
 
-## Project structure
+## Open in Unity
 
-- `Assets/` — scenes, scripts, and game assets
-- `Packages/` — Unity package manifest and lock file
-- `ProjectSettings/` — editor and project configuration
-- `media/` — available screen recordings
+1. Install Unity Hub, Unity **2022.3.11f1**, and [Git LFS](https://git-lfs.com/).
+2. Run `git lfs install`, then clone this repository.
+3. Add the cloned directory in Unity Hub and allow Unity to import its assets.
+4. Open `Assets/Scenes/Spawning Scene.unity` and press Play.
 
-## Assets and attribution
+## Repository layout
 
-This project may contain third-party or tutorial assets. Check the included asset licenses and permissions before redistributing or reusing them.
+- `Assets/` — C# scripts, scenes, prefabs and game assets
+- `Packages/` — Unity package configuration
+- `ProjectSettings/` — Unity project and build settings
+- `media/` — gameplay recording(s) and preview image
+
+## Status and credits
+
+The project is shared as a learning and portfolio prototype; behaviour and full rule coverage have not been independently verified in Unity.
+> **Project note:** This is a development prototype. Review third-party asset licenses and verify individual contributions before reuse or attribution.
+
