@@ -1,11 +1,3 @@
-
-
-https://github.com/user-attachments/assets/f512f9e8-1ee1-419b-a51f-023fbf3d5ea0
-
-
-
-https://github.com/user-attachments/assets/221c6412-fb09-4829-a558-69affb3cac06
-
 # Drag & Dung | Dungeon adventure
 
 A top-down dungeon prototype with combat, enemies, collectables and transitions between scenes.
@@ -15,6 +7,12 @@ A top-down dungeon prototype with combat, enemies, collectables and transitions 
 ![Gameplay preview](media/gameplay.png)
 
 ## Gameplay
+
+**Gameplay preview** (30-second excerpt; full recording linked below)
+
+https://github.com/user-attachments/assets/221c6412-fb09-4829-a558-69affb3cac06
+
+https://github.com/user-attachments/assets/f512f9e8-1ee1-419b-a51f-023fbf3d5ea0
 
 - [Watch gameplay recording 1](media/gameplay-1.mp4)
 - [Watch gameplay recording 2](media/gameplay-2.mp4)
