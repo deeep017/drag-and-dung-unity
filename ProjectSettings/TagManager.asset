@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - enemy
+  - nonCollidable
+  - fighter
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Player
+  - NPC
+  - Tiling
+  - Blocking
+  - actor
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Floor
+    uniqueID: 3068251401
+    locked: 0
+  - name: Collision
+    uniqueID: 4067788827
+    locked: 0
+  - name: Blocking
+    uniqueID: 2409139155
+    locked: 0
+  - name: Collidable
+    uniqueID: 4111776161
+    locked: 0
+  - name: player
+    uniqueID: 1182555047
+    locked: 0
+  - name: enemy
+    uniqueID: 2370729339
+    locked: 0
+  - name: Weapon
+    uniqueID: 144093861
+    locked: 0
+  - name: elements lay-2
+    uniqueID: 3894480315
+    locked: 0

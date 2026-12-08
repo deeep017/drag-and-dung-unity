@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: cea219f3ac26040449de182ccec1ca41
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - Player: {instanceID: 0}
+  - sprite_pow: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  - goPow: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
